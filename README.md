@@ -2,7 +2,7 @@
 
 **Your password hatches a monster. Then four hackers try to kill it.**
 
-🔗 **Live demo:** _paste your Vercel link here_
+🔗 **Live demo:** https://password-kaiju.vercel.app/
 
 ![Password Kaiju screenshot](docs/screenshot.png)
 
